@@ -193,3 +193,4 @@ git commit -m "【说清楚这次改了什么】"         # 3. 提交（小步�
 git pull --rebase                             # 4. 拉取远程最新代码（多人协作时）
 git push origin master                        # 5. 推送到远程（分支名按实际换）
 git log --oneline -5                          # 6. 确认刚才的提交
+git reset
